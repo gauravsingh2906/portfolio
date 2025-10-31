@@ -15,14 +15,19 @@ import org.jetbrains.compose.web.css.*
 
 @InitSilk
 fun initStyles(ctx: InitSilkContext) {
-    ctx.stylesheet.registerStyleBase("html, body") { Modifier.fillMaxHeight() }
+    ctx.stylesheet.registerStyleBase("html, body") {
+        Modifier.fillMaxHeight().backgroundColor(Color.transparent)
+    }
+    ctx.stylesheet.registerStyleBase("#root") {
+        Modifier.backgroundColor(Color.transparent) // ✅ remove root bg
+    }
 }
 
 @App
 @Composable
 fun AppEntry(content: @Composable () -> Unit) {
     SilkApp {
-        Surface(SmoothColorStyle.toModifier().fillMaxHeight()) {
+        Surface(SmoothColorStyle.toModifier().fillMaxHeight().backgroundColor(Color.transparent)) {
             content()
         }
     }
