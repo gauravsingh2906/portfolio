@@ -86,7 +86,7 @@ fun ResumeSection() {
             // --- DOWNLOAD BUTTON ---
             ResumeButton(
                 label = "Download Resume (PDF)",
-                url = "/public/resume.pdf"
+                url = "resume1.pdf"
             )
         }
     }

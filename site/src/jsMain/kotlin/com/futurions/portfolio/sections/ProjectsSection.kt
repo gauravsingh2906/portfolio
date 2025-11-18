@@ -1,26 +1,19 @@
 package com.futurions.portfolio.sections
 
 import androidx.compose.runtime.Composable
-import androidx.compose.web.events.SyntheticMouseEvent
-import com.futurions.portfolio.theme.AppColors.Card
 import com.varabyte.kobweb.compose.css.*
 import com.varabyte.kobweb.compose.css.functions.blur
 import com.varabyte.kobweb.compose.foundation.layout.*
 import com.varabyte.kobweb.compose.ui.Alignment
 import com.varabyte.kobweb.compose.ui.Modifier
-import com.varabyte.kobweb.compose.ui.graphics.Colors
 import com.varabyte.kobweb.compose.ui.modifiers.*
 import com.varabyte.kobweb.compose.ui.toAttrs
 import com.varabyte.kobweb.silk.components.graphics.Image
-import com.varabyte.kobweb.silk.components.layout.SimpleGrid
-import com.varabyte.kobweb.silk.components.layout.numColumns
 import com.varabyte.kobweb.silk.components.text.SpanText
-import com.varabyte.kobweb.silk.style.toModifier
 import com.varabyte.kobweb.silk.theme.colors.ColorMode
 import org.jetbrains.compose.web.css.*
 import org.jetbrains.compose.web.css.JustifyContent
 import org.jetbrains.compose.web.dom.Img
-import org.jetbrains.compose.web.dom.Text
 
 @Composable
 fun ProjectsSection() {
@@ -100,7 +93,7 @@ data class Project(
     val imageUrl: String,
     val githubUrl:String?=null,
     val icons: List<String> ?= null,
-    val projectTags: List<String>?=null,
+    val features: List<String>?=null,
     val playStoreLink: String?=null
 )
 

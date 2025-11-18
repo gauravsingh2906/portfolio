@@ -8,15 +8,11 @@ import com.varabyte.kobweb.compose.css.ObjectFit
 import com.varabyte.kobweb.compose.css.TextAlign
 import com.varabyte.kobweb.compose.foundation.layout.*
 import com.varabyte.kobweb.compose.ui.Alignment
-import org.jetbrains.compose.web.css.CSSKeyframe
 import org.jetbrains.compose.web.css.percent
-import org.jetbrains.compose.web.dom.Style
 import com.varabyte.kobweb.compose.ui.Modifier
-import com.varabyte.kobweb.compose.foundation.layout.Spacer
 import com.varabyte.kobweb.compose.ui.modifiers.*
 import com.varabyte.kobweb.compose.ui.styleModifier
 import com.varabyte.kobweb.compose.ui.toAttrs
-import com.varabyte.kobweb.silk.components.forms.CheckedState.Companion.from
 import com.varabyte.kobweb.silk.components.graphics.Image
 import com.varabyte.kobweb.silk.components.layout.SimpleGrid
 import com.varabyte.kobweb.silk.components.layout.numColumns
@@ -25,8 +21,6 @@ import kotlinx.browser.window
 import org.jetbrains.compose.web.ExperimentalComposeWebApi
 import org.jetbrains.compose.web.css.*
 import org.jetbrains.compose.web.dom.Div
-import org.jetbrains.compose.web.dom.Img
-import org.jetbrains.compose.web.dom.Style
 
 @Composable
 fun Projects() {
@@ -70,80 +64,114 @@ fun Projects() {
                         "/tools/firebase.png",
                         "/tools/figma_1.png"
                     ),
-                    projectTags = listOf(
-                        "KOIN DI",
-                        "MVVM",
-                        "Multi-Module",
-                        "Flow/Coroutines",
-                        "Supabase"
+                    features = listOf(
+                        "Dependency Injection - Koin",
+                        "Multi-Module Clean Architecture (MVVM + KMM)",
+                        "Firebase Auth & Supabase integration for storage and product management",
                     )
                 ),
                 Project(
                     "Math Mingle",
-                    "Grocery delivery app using Kotlin + XML + ViewModel",
+                    "A brain-boosting app designed to level up users math speed and memory skills.",
                     "/images/kobweb_math_mingle.png",
                     icons = listOf(
                         "/tools/Android.png",
                         "/tools/compose1.png",
                         "/tools/figma_1.png"
                     ),
-                    projectTags = listOf(
-                        "5 game modes: Sudoku, Math Memory, Algebra Quiz and more",
-                        "Level-based progression with XP system",
-                        "Smooth Compose UI + animations",
-                        "Secure user stats using ViewModel architecture"
+                    features = listOf(
+                        "Clean Architecture + MVVM with Dagger Hilt",
+                        "Offline-ready data handling using Room + Flow",
+                        "Multiple game modes including Sudoku, quick-math drills, and memory tests"
                     ),
                     playStoreLink = "https://play.google.com/store/apps/details?id=com.futurion.apps.mindmingle"
-
                 ),
                 Project(
                     "QuizTime",
-                    "Quiz app powered by Ktor backend & MongoDB",
+                    "A programming-focused quiz app that helps users level up their coding skills.",
                     "/images/quiz_special.png",
                     icons = listOf(
                         "/tools/intelliJ.svg",
                         "/tools/Android.png",
                         "/tools/compose1.png",
+                    ),
+                    features = listOf(
+                        "Custom-built backend using Ktor + MongoDB, deployed on Railway",
+                        "Clean Architecture + MVVM with offline caching via Room + Flow",
+                        "Custom HTTP client for complete control over API handling"
                     )
                 ),
                 Project(
                     "Image Vista",
-                    "A modern Android app built with Jetpack Compose and Clean Architecture to explore, search, and save beautiful photos from the Unsplash API. Users can download, share, and set wallpapers easily.",
+                    "A modern Android app to explore, search, and save beautiful photos from the Unsplash API. Users can download, share, and set wallpapers easily.",
                     "/images/kobweb_vista.png",
                     icons = listOf(
                         "/tools/Android.png",
                         "/tools/compose1.png",
                         "/tools/firebase.png",
                         "/tools/figma_1.png"
+                    ),
+                    features = listOf(
+                        "Paging 3 with Flow + LiveData for seamless image loading",
+                        "Clean Architecture + MVVM with Room caching",
+                        "Dagger Hilt for structured and scalable DI"
                     )
                 ),
                 Project(
-                    "Mario Platformer (Godot)",
-                    "2D Mario-style game made with Godot using GDScript",
-                    "/images/godot_mario.png"
+                    "Mario Platformer",
+                    "A 2D Mario-style platformer built in Godot using custom sprites and animations",
+                    "/images/godot_mario.png",
+                    features = listOf(
+                        "Built with Godot Engine using GDScript",
+                        "Custom animations + sprite handling for player movement",
+                        "Hand-crafted level design with enemy and obstacle logic"
+                    ),
+                    icons = listOf(
+                        "/tools/gd_script.png"
+                    ),
                 ),
                 Project(
-                    "Castle Adventure (UE5)",
-                    "Castle exploration game made using Unreal Engine 5 Blueprints",
-                    "/images/unreal_castle.png"
+                    "Castle Adventure",
+                    "Castle Environment game made using Unreal Engine 5 Blueprints",
+                    "/images/unreal_castle.png",
+                    features = listOf(
+                        "Built entirely with Blueprint Visual Scripting",
+                        "Detailed environment design with custom landscapes and castle areas",
+                        "Interactive UI + basic player controls for exploring the world"
+                    ),
+                    icons = listOf(
+                        "https://www.citypng.com/public/uploads/preview/hd-unreal-engine-white-logo-icon-png-7017516949697958pnkct2kiz.png"
+                    ),
                 ),
                 Project(
-                    "PDF Creator",
-                    "This portfolio made with Kobweb & Compose Web",
-                    "/images/quiz_threeee.png"
+                    "Whiteboard",
+                    "A multiplatform whiteboard app for Android and Web using Kotlin",
+                    "/images/whiteboard.png",
+                    features = listOf(
+                        "Clean Architecture + MVVM with Flow-based onAction + event handling",
+                        "Room + DataStore for synced storage across features",
+                        "Multiplatform setup using Koin DI with shared modules for repositories & ViewModels"
+                    ),
+                    icons = listOf(
+                        "/tools/Android.png",
+                        "/tools/compose1.png",
+                        "/tools/kotlin.png",
+
+                    )
                 ),
                 Project(
                     "Shree Bhagawad Gita",
-                    "2D Anime City builder game in Unreal Engine",
+                    "A spiritual learning app built with Kotlin + XML, offering Gita chapters in Hindi and English",
                     "/images/gita_kotlin.png",
-                    icons = listOf("/tools/Android.png","/tools/kobweb_xml.png"),
-                    projectTags = listOf(
-                        "Kotlin",
-                        "XML",
-                        "DI -Dagger Hilt",
-                        "MVVM",
-                        "Retrofit",
-                        "Rapid API"
+                    icons = listOf(
+                        "/tools/Android.png",
+                        "/tools/kotlin.png",
+                        "/tools/kobweb_xml.png"
+                    ),
+                    features = listOf(
+                        "Retrofit + Room + SharedPreferences for fast API fetch + offline access",
+                        "Dagger Hilt + MVVM clean architecture setup",
+                        "AI-generated chapter audio for an immersive listening experience",
                     )
                 ),
             )
@@ -155,7 +183,7 @@ fun Projects() {
                     imgPath = project.imageUrl,
                     githubUrl = project.githubUrl ?: "",
                     iconsList = project.icons ?: listOf(),
-                    projectTags = project.projectTags ?: listOf()
+                    projectTags = project.features ?: listOf()
                 )
             }
         }
@@ -217,7 +245,7 @@ fun ProjectCard2(
     Column(
         modifier = Modifier
             .width(420.px)
-            .height(550.px)
+            .height(580.px)
             .background(
                 com.varabyte.kobweb.compose.ui.graphics.Color
                     .rgba(10, 10, 15, 0.7f)
@@ -298,7 +326,7 @@ fun ProjectCard2(
             modifier = Modifier
                 .fontSize(20.px)
                 .fontWeight(FontWeight.Bold)
-                .padding(top = 16.px)
+                .padding(top = 10.px)
                 .color(rgb(255, 255, 255))
         )
 
@@ -307,8 +335,8 @@ fun ProjectCard2(
             modifier = Modifier
                 .fontSize(14.px)
                 .lineHeight(22.px)
-                .color(rgba(200, 200, 200, 0.9f))
-                .padding(top = 10.px)
+                .color(rgba(200, 200, 200,1f))
+                .padding(top = 10.px, bottom = 14.px)
                 .textAlign(TextAlign.Center)
         )
 

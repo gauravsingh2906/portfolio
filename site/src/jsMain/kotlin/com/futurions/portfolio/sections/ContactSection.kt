@@ -93,10 +93,14 @@ fun ContactSection() {
                 verticalAlignment = Alignment.CenterVertically,
                 horizontalArrangement = Arrangement.Center
             ) {
-                ContactIcon("Email", "/icons/email.png", "gaurav29k06@gmail.com")
+                ContactIcon(
+                    "Email",
+                    "/tools/mail.png",
+                    "https://mail.google.com/mail/?view=cm&fs=1&to=gaurav29k06@gmail.com&su=Hello&body=I%20want%20to%20talk%20about..."
+                )
                 ContactIcon("GitHub", "/tools/GitHub.svg", "https://github.com/gauravsingh2906")
-                ContactIcon("LinkedIn", "/icons/linkedin.png", "https://www.linkedin.com/in/gaurav-singh-913b6728a")
-                ContactIcon("PlayStore", "/icons/playstore.png", "https://play.google.com/store/apps/details?id=com.futurion.apps.mindmingle")
+                ContactIcon("LinkedIn", "/tools/linkedin.png", "https://www.linkedin.com/in/gaurav-singh-913b6728a")
+                ContactIcon("PlayStore", "/tools/playstore.png", "https://play.google.com/store/apps/details?id=com.futurion.apps.mindmingle")
             }
         }
     }
